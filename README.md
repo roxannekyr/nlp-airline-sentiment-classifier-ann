@@ -52,7 +52,7 @@ Input (TF-IDF features)
 
 A two-stage strategy was used to balance exploration and precision:
 
-**Stage 1 — Random Search (50 trials)**
+**Stage 1 - Random Search (50 trials)**
 
 Explored a wide parameter space:
 
@@ -65,7 +65,7 @@ Explored a wide parameter space:
 | Dropout p1/p2 | {0.1, 0.2, 0.3, 0.4, 0.5, 0.6} |
 | Batch size | {16, 32, 64, 128, 256} |
 
-**Stage 2 — Grid Search (focused)**
+**Stage 2 - Grid Search (focused)**
 
 Built a tight neighbor grid around the top-ranked random trial and exhaustively evaluated all combinations, selecting the configuration maximizing validation F1.
 
